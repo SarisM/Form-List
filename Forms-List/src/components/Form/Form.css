@@ -1,0 +1,111 @@
+/* Contenedor principal */
+.todo-container {
+    max-width: 450px;
+    margin: auto;
+    padding: 20px;
+    background: #1e1e2f;
+    border-radius: 12px;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Título */
+.title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Filtro */
+.filter-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.filter-container select {
+    padding: 5px;
+    border-radius: 6px;
+    border: none;
+}
+
+/* Formulario */
+.form-container {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.form-container input,
+.form-container select {
+    flex: 1;
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.form-container button {
+    padding: 8px 12px;
+    background-color: #4e9af1;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form-container button:hover {
+    background-color: #3277c4;
+}
+
+/* Lista de tareas */
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2c2c3e;
+    margin-bottom: 8px;
+    padding: 8px 10px;
+    border-radius: 6px;
+}
+
+/* Colores según urgencia */
+.task-item.bajo {
+    border-left: 5px solid #4caf50;
+}
+
+.task-item.medio {
+    border-left: 5px solid #ff9800;
+}
+
+.task-item.alto {
+    border-left: 5px solid #f44336;
+}
+
+/* Etiqueta de urgencia */
+.urgency-tag {
+    font-size: 0.8rem;
+    padding: 3px 8px;
+    border-radius: 12px;
+    background-color: rgba(255,255,255,0.1);
+    margin-right: 10px;
+}
+
+/* Botón eliminar */
+.task-item button {
+    background: #e74c3c;
+    border: none;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.task-item button:hover {
+    background: #c0392b;
+}
